@@ -1,0 +1,226 @@
+/* =============================================
+   TASKFLOW — responsive.css
+   Media queries for tablet and mobile layouts
+   ============================================= */
+
+/* ---------- TABLET (max 1024px) ---------- */
+@media (max-width: 1024px) {
+
+  /* Hero: stack into single column */
+  .hero {
+    grid-template-columns: 1fr;
+    text-align: center;
+    padding: 60px 24px 72px;
+    min-height: unset;
+    gap: 48px;
+  }
+
+  .hero-subtitle {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-actions {
+    justify-content: center;
+  }
+
+  .hero-note {
+    text-align: center;
+  }
+
+  /* Features: 2 columns on tablet */
+  .features-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Pricing: still 3 but tighter */
+  .pricing-grid {
+    gap: 16px;
+  }
+
+  .pricing-card {
+    padding: 28px 20px;
+  }
+
+  /* Blog: 2 columns on tablet */
+  .blog-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Contact: stack into single column */
+  .contact-inner {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .contact-form-wrap {
+    padding: 32px 28px;
+  }
+}
+
+/* ---------- MOBILE (max 768px) ---------- */
+@media (max-width: 768px) {
+
+  /* --- Navbar --- */
+  .nav-links {
+    display: none; /* hide desktop links */
+  }
+
+  .nav-actions .btn {
+    display: none; /* hide desktop CTA button */
+  }
+
+  /* Keep dark mode button visible */
+  .nav-actions {
+    margin-left: auto;
+  }
+
+  .hamburger {
+    display: flex; /* show hamburger icon */
+  }
+
+  /* --- Section spacing --- */
+  .section-container {
+    padding: 64px 20px;
+  }
+
+  .section-header {
+    margin-bottom: 40px;
+  }
+
+  /* --- Hero --- */
+  .hero {
+    padding: 48px 20px 64px;
+    gap: 40px;
+  }
+
+  .hero-title {
+    font-size: 2.1rem;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  /* Dashboard illustration: shrink a bit */
+  .dashboard-body {
+    padding: 14px;
+    gap: 10px;
+  }
+
+  .task-row {
+    font-size: 0.82rem;
+    padding: 10px 12px;
+  }
+
+  /* --- Features: single column --- */
+  .features-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .feature-card {
+    padding: 26px 22px;
+  }
+
+  /* --- Pricing: single column --- */
+  .pricing-grid {
+    grid-template-columns: 1fr;
+    max-width: 420px;
+    margin: 0 auto;
+  }
+
+  /* Push featured card to top on mobile */
+  .pricing-featured {
+    order: -1;
+  }
+
+  /* --- Blog: single column --- */
+  .blog-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* --- Contact --- */
+  .contact-inner {
+    gap: 32px;
+  }
+
+  .contact-form-wrap {
+    padding: 26px 20px;
+  }
+
+  /* --- Footer --- */
+  .footer-links {
+    gap: 4px;
+  }
+}
+
+/* ---------- SMALL MOBILE (max 480px) ---------- */
+@media (max-width: 480px) {
+
+  .hero-title {
+    font-size: 1.85rem;
+  }
+
+  .hero-badge {
+    font-size: 0.74rem;
+  }
+
+  .section-header h2 {
+    font-size: 1.7rem;
+  }
+
+  .price-amount {
+    font-size: 2.1rem;
+  }
+
+  .contact-form-wrap {
+    padding: 22px 16px;
+  }
+
+  .hero-dashboard {
+    font-size: 0.85rem;
+  }
+
+  .progress-bar-wrap {
+    font-size: 0.74rem;
+  }
+}
+
+/* ---------- LARGE DESKTOP (min 1280px) ---------- */
+@media (min-width: 1280px) {
+
+  .hero {
+    gap: 80px;
+    padding: 100px 24px 120px;
+  }
+
+  .hero-title {
+    font-size: 4rem;
+  }
+
+  .features-grid {
+    gap: 28px;
+  }
+
+  .pricing-grid {
+    gap: 28px;
+  }
+
+  .blog-grid {
+    gap: 28px;
+  }
+}
+
+/* ---------- REDUCED MOTION (accessibility) ---------- */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
